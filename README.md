@@ -1,0 +1,1 @@
+A Solidity Counter Smart Contract with owner-restricted increment and decrement functions. For Task 1, I implemented a new query function called get_counter_description() that returns the stored counter description without modifying the blockchain state.
